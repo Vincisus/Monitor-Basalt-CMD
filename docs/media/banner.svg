@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="ember" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#B8401A"/>
+      <stop offset="0.5" stop-color="#F2662B"/>
+      <stop offset="1" stop-color="#FFB547"/>
+    </linearGradient>
+    <pattern id="cells" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="12" height="12" rx="2" fill="#12161A"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" fill="#090B0D"/>
+  <rect x="860" y="40" width="380" height="240" fill="url(#cells)" opacity="0.9"/>
+  <g opacity="0.85">
+    <rect x="874" y="96" width="12" height="12" rx="2" fill="#F2662B"/>
+    <rect x="958" y="138" width="12" height="12" rx="2" fill="#FFB547"/>
+    <rect x="1042" y="68" width="12" height="12" rx="2" fill="#B8401A"/>
+    <rect x="1112" y="194" width="12" height="12" rx="2" fill="#F2662B"/>
+    <rect x="1182" y="110" width="12" height="12" rx="2" fill="#FFB547"/>
+    <rect x="916" y="222" width="12" height="12" rx="2" fill="#C2CAD0" opacity="0.6"/>
+    <rect x="1070" y="250" width="12" height="12" rx="2" fill="#9A86E0" opacity="0.7"/>
+  </g>
+  <polyline points="40,262 120,250 190,256 260,214 330,226 400,170 470,186 540,140 610,156 680,118 760,128"
+            fill="none" stroke="url(#ember)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+  <text x="40" y="118" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="74" font-weight="700" fill="url(#ember)">Monitor Basalt</text>
+  <text x="40" y="168" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="34" fill="#A7B0B8">nel terminale · CMD · PowerShell · macOS · Linux</text>
+  <text x="40" y="214" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="24" fill="#5E6A75">tok/s · prefill · esperti in VRAM · GPU · log · benchmark</text>
+</svg>
